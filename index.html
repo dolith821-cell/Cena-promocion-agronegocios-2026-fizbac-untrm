@@ -5,62 +5,115 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#081322">
-<title>Cena de Promoción 2026 | Agronegocios UNTRM</title>
+
+<title>Cena de Promoción 2026-II | Agronegocios UNTRM</title>
+
+<meta name="description" content="Cena de Promoción 2026-II Robert Merardo de la Cruz Alvarado. Ingeniería en Agronegocios, X ciclo, FIZBAC - UNTRM.">
 
 <style>
 
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,500&family=Montserrat:wght@300;400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600&family=Montserrat:wght@300;400;500;600&display=swap');
 
 * {
   box-sizing: border-box;
 }
 
+:root {
+  --gold: #e4c58a;
+  --gold-light: #fff0ba;
+  --navy: #081322;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   margin: 0;
-  background: radial-gradient(ellipse at top,#263e60,#081322 75%);
-  color: #fff;
-  font-family: 'Montserrat',Arial,sans-serif;
+  background: radial-gradient(
+    ellipse at top,
+    #294568,
+    #101f35 40%,
+    #081322 85%
+  );
+  color: #ffffff;
+  font-family: 'Montserrat', Arial, sans-serif;
   text-align: center;
   min-height: 100vh;
 }
 
 .gold {
-  color: #e4c58a;
+  color: var(--gold);
 }
 
-h1,h2 {
-  font-family: 'Cormorant Garamond',Georgia,serif;
+h1, h2, h3 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
   font-weight: 500;
 }
+
+p {
+  font-size: 15px;
+  line-height: 1.9;
+  font-weight: 300;
+}
+
+h2 {
+  font-size: 38px;
+  color: var(--gold);
+  margin: 10px 0 25px;
+}
+
+section {
+  padding: 30px 10px;
+}
+
+/* PORTADA */
 
 .cover {
   min-height: 100vh;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 24px;
+  padding: 30px 24px;
 }
 
 .frame {
+  position: relative;
   border: 1px solid #c5a46c;
   outline: 1px solid #786440;
   outline-offset: 6px;
   max-width: 650px;
   width: 100%;
   padding: 45px 24px;
-  background: rgba(9,20,37,.75);
-  box-shadow: 0 15px 70px #0005;
+  background: rgba(9,20,37,.85);
+  box-shadow: 0 15px 70px #0006;
+}
+
+.frame::before,
+.frame::after {
+  content: "✦";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #f1dca8;
+  background: #101e32;
+  padding: 0 12px;
+  font-size: 18px;
+}
+
+.frame::before {
+  top: -12px;
+}
+
+.frame::after {
+  bottom: -12px;
 }
 
 .university {
   font-size: 11px;
   letter-spacing: 2px;
   line-height: 1.8;
-}
-
-.cap {
-  font-size: 65px;
-  margin: 25px 0;
+  color: var(--gold);
 }
 
 h1 {
@@ -68,14 +121,16 @@ h1 {
   font-style: italic;
   line-height: .95;
   margin: 20px 0;
-  color: #e4c58a;
+  color: var(--gold);
+  text-shadow: 0 0 22px #e4c58a20;
 }
 
 .year {
-  font-family: Georgia,serif;
-  font-size: 48px;
-  letter-spacing: 12px;
-  margin: 20px 0;
+  font-family: Georgia, serif;
+  font-size: clamp(30px,8vw,48px);
+  letter-spacing: 6px;
+  margin: 22px 0;
+  color: #fff1ce;
 }
 
 .subtitle {
@@ -86,16 +141,121 @@ h1 {
 
 .line {
   height: 1px;
-  background: linear-gradient(90deg,transparent,#d9b979,transparent);
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #d9b979,
+    transparent
+  );
   margin: 28px auto;
   width: 85%;
 }
 
-button,.button {
+/* BIRRETE DORADO ANIMADO */
+
+.cap {
+  width: 100%;
+  max-width: 280px;
+  margin: 20px auto 10px;
+  position: relative;
+}
+
+.cap svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.cap-art {
+  animation: floatCap 5s ease-in-out infinite;
+  transform-origin: center;
+  filter: drop-shadow(0 0 12px #eabf5755);
+}
+
+.sparkle {
+  fill: #fff1b8;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: sparkle 2.5s ease-in-out infinite;
+}
+
+.sparkle.s2 {
+  animation-delay: .5s;
+}
+
+.sparkle.s3 {
+  animation-delay: 1s;
+}
+
+.sparkle.s4 {
+  animation-delay: 1.5s;
+}
+
+.sparkle.s5 {
+  animation-delay: 2s;
+}
+
+@keyframes sparkle {
+  0%,100% {
+    opacity: .3;
+    transform: scale(.65);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.15);
+    filter: drop-shadow(0 0 5px #ffdb70);
+  }
+}
+
+@keyframes floatCap {
+  0%,100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+/* NOMBRE DE LA PROMOCION */
+
+.promotion-name {
+  margin: 25px auto;
+  padding: 18px 5px;
+  border-top: 1px solid #b8975860;
+  border-bottom: 1px solid #b8975860;
+}
+
+.promotion-label {
+  color: var(--gold);
+  font-size: 10px;
+  letter-spacing: 3px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.promotion-name h3 {
+  font-size: clamp(26px,6vw,38px);
+  font-style: italic;
+  font-weight: 600;
+  line-height: 1.15;
+  margin: 0;
+  color: #f5dca0;
+  text-shadow: 0 0 15px #e4c58a25;
+}
+
+/* BOTONES */
+
+button, .button {
   display: inline-block;
   border: 1px solid #e4c58a;
-  border-radius: 5px;
-  background: linear-gradient(135deg,#b89758,#f1dca8);
+  border-radius: 6px;
+  background: linear-gradient(
+    135deg,
+    #b89758,
+    #fff0b9,
+    #d5ad60
+  );
   color: #101b2e;
   padding: 15px 25px;
   font-family: inherit;
@@ -104,11 +264,12 @@ button,.button {
   text-decoration: none;
   margin: 12px 0;
   transition: .3s;
+  box-shadow: 0 4px 15px #0003;
 }
 
-button:hover,.button:hover {
+button:hover, .button:hover {
   transform: translateY(-3px);
-  box-shadow: 0 5px 25px #d9b97944;
+  box-shadow: 0 5px 25px #d9b97955;
 }
 
 button:disabled {
@@ -116,6 +277,8 @@ button:disabled {
   cursor: wait;
   transform: none;
 }
+
+/* CONTENIDO PRINCIPAL */
 
 #invitation {
   display: none;
@@ -128,7 +291,7 @@ button:disabled {
 @keyframes appear {
   from {
     opacity: 0;
-    transform: translateY(30px);
+    transform: translateY(25px);
   }
   to {
     opacity: 1;
@@ -136,21 +299,71 @@ button:disabled {
   }
 }
 
-section {
-  padding: 30px 10px;
+/* RECONOCIMIENTO ESPECIAL */
+
+.tribute {
+  position: relative;
+  padding: 35px 20px;
+  border: 1px solid #b8975870;
+  border-radius: 12px;
+  background: radial-gradient(
+    ellipse at top,
+    #d9b97912,
+    #ffffff02 75%
+  );
+  margin: 15px 0;
 }
 
-p {
-  font-size: 15px;
-  line-height: 1.9;
-  font-weight: 300;
-}
-
-h2 {
-  font-size: 38px;
+.ornament {
   color: #e4c58a;
-  margin: 10px 0 25px;
+  font-size: 24px;
+  letter-spacing: 8px;
+  margin-bottom: 22px;
 }
+
+.tribute-label {
+  color: var(--gold);
+  font-size: 10px;
+  letter-spacing: 2.5px;
+  font-weight: 500;
+}
+
+.tribute h2 {
+  font-size: 32px;
+  margin: 18px 0 8px;
+}
+
+.tribute h3 {
+  font-size: clamp(30px,7vw,42px);
+  font-style: italic;
+  line-height: 1.1;
+  color: #f5dca0;
+  margin: 12px 0 24px;
+}
+
+.tribute p {
+  font-size: 14px;
+  line-height: 1.95;
+  color: #f2f0eb;
+}
+
+.tribute-quote {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 27px !important;
+  font-style: italic;
+  line-height: 1.4 !important;
+  color: #f0d69c !important;
+  padding: 10px 0;
+}
+
+.tribute-signature {
+  color: var(--gold);
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  line-height: 2;
+}
+
+/* DETALLES DEL EVENTO */
 
 .details {
   display: grid;
@@ -167,7 +380,7 @@ h2 {
 
 .detail span {
   display: block;
-  font-size: 26px;
+  font-size: 28px;
   margin-bottom: 12px;
 }
 
@@ -178,7 +391,7 @@ h2 {
 .detail small {
   display: block;
   font-size: 11px;
-  color: #e4c58a;
+  color: var(--gold);
   margin-top: 8px;
 }
 
@@ -188,9 +401,11 @@ h2 {
 }
 
 .location strong {
-  font-size: 22px;
-  color: #e4c58a;
+  font-size: 23px;
+  color: var(--gold);
 }
+
+/* CUENTA REGRESIVA */
 
 .countdown {
   display: grid;
@@ -202,13 +417,14 @@ h2 {
   border: 1px solid #b8975866;
   padding: 18px 4px;
   border-radius: 6px;
+  background: #ffffff03;
 }
 
 .time b {
   display: block;
   font-size: 30px;
-  color: #e4c58a;
-  font-family: Georgia,serif;
+  color: var(--gold);
+  font-family: Georgia, serif;
 }
 
 .time small {
@@ -216,15 +432,7 @@ h2 {
   letter-spacing: 1px;
 }
 
-.quote {
-  font-family: 'Cormorant Garamond',Georgia,serif;
-  font-style: italic;
-  font-size: 27px;
-  color: #e4c58a;
-  line-height: 1.5;
-}
-
-/* FORMULARIO DE CONFIRMACION */
+/* FORMULARIO DE ASISTENCIA */
 
 .rsvp-form {
   border: 1px solid #b8975880;
@@ -243,7 +451,7 @@ h2 {
 
 .rsvp-form label {
   display: block;
-  color: #e4c58a;
+  color: var(--gold);
   font-size: 13px;
   letter-spacing: 1px;
   margin-bottom: 10px;
@@ -263,7 +471,7 @@ h2 {
 }
 
 .rsvp-form input[type="text"]:focus {
-  border-color: #e4c58a;
+  border-color: var(--gold);
   box-shadow: 0 0 10px #e4c58a30;
 }
 
@@ -285,14 +493,14 @@ h2 {
 }
 
 .rsvp-option input {
-  accent-color: #e4c58a;
+  accent-color: var(--gold);
   width: 18px;
   height: 18px;
   flex-shrink: 0;
 }
 
 .rsvp-option:has(input:checked) {
-  border-color: #e4c58a;
+  border-color: var(--gold);
   background: #e4c58a18;
 }
 
@@ -322,8 +530,18 @@ h2 {
 
 .rsvp-message {
   text-align: center;
-  color: #e4c58a;
+  color: var(--gold);
   font-size: 14px;
+}
+
+/* MENSAJE FINAL */
+
+.quote {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-style: italic;
+  font-size: 27px;
+  color: var(--gold);
+  line-height: 1.5;
 }
 
 footer {
@@ -334,7 +552,17 @@ footer {
   color: #d8bc87;
 }
 
-/* ADAPTACION PARA CELULARES */
+.footer-name {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-style: italic;
+  font-size: 27px;
+  letter-spacing: 0;
+  line-height: 1.3;
+  margin: 15px 0 20px;
+  color: #f5dca0;
+}
+
+/* ADAPTACION A CELULARES */
 
 @media(max-width:480px) {
 
@@ -344,6 +572,10 @@ footer {
 
   section {
     padding: 24px 0;
+  }
+
+  .cap {
+    max-width: 230px;
   }
 
   .detail strong {
@@ -367,6 +599,11 @@ footer {
     font-size: 11px;
   }
 
+  .university {
+    font-size: 10px;
+    letter-spacing: 1.4px;
+  }
+
   .rsvp-form {
     padding: 22px 14px;
   }
@@ -380,13 +617,28 @@ footer {
     letter-spacing: .5px;
   }
 
+  .tribute {
+    padding: 28px 14px;
+  }
+
+  .tribute p {
+    font-size: 13px;
+  }
+
+  .tribute-quote {
+    font-size: 24px !important;
+  }
+
 }
 
 @media(prefers-reduced-motion:reduce) {
-  *,*::before,*::after {
+
+  *, *::before, *::after {
     animation: none !important;
     transition: none !important;
+    scroll-behavior: auto !important;
   }
+
 }
 
 </style>
@@ -394,87 +646,371 @@ footer {
 
 <body>
 
+<!-- DISEÑO VECTORIAL DEL BIRRETE DORADO -->
+
+<template id="goldCapTemplate">
+
+<svg viewBox="0 0 320 205"
+xmlns="http://www.w3.org/2000/svg"
+role="img"
+aria-label="Birrete de graduación dorado con destellos">
+
+<defs>
+
+<linearGradient id="capGold"
+x1="0%" y1="0%" x2="85%" y2="100%">
+
+<stop offset="0%" stop-color="#fff9df"/>
+<stop offset="25%" stop-color="#ffe298"/>
+<stop offset="48%" stop-color="#c28b2e"/>
+<stop offset="72%" stop-color="#f9d978"/>
+<stop offset="100%" stop-color="#a76b18"/>
+
+</linearGradient>
+
+<linearGradient id="baseGold"
+x1="0%" y1="0%" x2="100%" y2="70%">
+
+<stop offset="0%" stop-color="#8d5918"/>
+<stop offset="45%" stop-color="#f6d579"/>
+<stop offset="75%" stop-color="#d5a448"/>
+<stop offset="100%" stop-color="#9b671e"/>
+
+</linearGradient>
+
+<radialGradient id="goldHalo">
+
+<stop offset="0%" stop-color="#f4c75e"
+stop-opacity=".30"/>
+
+<stop offset="100%" stop-color="#eebd53"
+stop-opacity="0"/>
+
+</radialGradient>
+
+</defs>
+
+<!-- RESPLANDOR -->
+
+<ellipse cx="160" cy="100"
+rx="155" ry="100"
+fill="url(#goldHalo)"/>
+
+<!-- DESTELLOS ANIMADOS -->
+
+<g class="sparkle">
+<path d="M32 40 Q34 52 46 54 Q34 56 32 68 Q30 56 18 54 Q30 52 32 40Z"/>
+</g>
+
+<g class="sparkle s2">
+<path d="M280 25 Q282 38 295 40 Q282 42 280 55 Q278 42 265 40 Q278 38 280 25Z"/>
+</g>
+
+<g class="sparkle s3">
+<path d="M72 12 Q74 20 82 22 Q74 24 72 32 Q70 24 62 22 Q70 20 72 12Z"/>
+</g>
+
+<g class="sparkle s4">
+<path d="M291 115 Q293 125 303 127 Q293 129 291 139 Q289 129 279 127 Q289 125 291 115Z"/>
+</g>
+
+<g class="sparkle s5">
+<path d="M42 142 Q44 153 55 155 Q44 157 42 168 Q40 157 29 155 Q40 153 42 142Z"/>
+</g>
+
+<g class="sparkle s2">
+<path d="M233 9 Q235 16 242 18 Q235 20 233 27 Q231 20 224 18 Q231 16 233 9Z"/>
+</g>
+
+<g class="sparkle s3">
+<path d="M92 169 Q94 178 103 180 Q94 182 92 191 Q90 182 81 180 Q90 178 92 169Z"/>
+</g>
+
+<g class="sparkle s4">
+<path d="M218 169 Q220 178 229 180 Q220 182 218 191 Q216 182 207 180 Q216 178 218 169Z"/>
+</g>
+
+<!-- BIRRETE METALICO -->
+
+<g class="cap-art">
+
+<path d="M94 90 L94 142 Q160 181 226 142 L226 90Z"
+fill="url(#baseGold)"
+stroke="#f5d784"
+stroke-width="1.5"/>
+
+<path d="M94 134 Q160 172 226 134"
+fill="none"
+stroke="#ffedaf"
+stroke-width="2"/>
+
+<path d="M22 81 L160 25 L298 81 L160 143Z"
+fill="#91611d"
+stroke="#f1d18a"
+stroke-width="1"/>
+
+<path d="M22 75 L160 19 L298 75 L160 132Z"
+fill="url(#capGold)"
+stroke="#fff0ba"
+stroke-width="1.8"/>
+
+<path d="M29 75 L160 125 L291 75"
+fill="none"
+stroke="#fff2c6"
+stroke-width="1.4"/>
+
+<path d="M160 74 Q215 74 260 96 L260 153"
+stroke="#79501b"
+stroke-width="6"
+fill="none"/>
+
+<path d="M160 74 Q215 74 260 96 L260 153"
+stroke="#f9d77b"
+stroke-width="3"
+fill="none"/>
+
+<ellipse cx="160" cy="74"
+rx="8" ry="4"
+fill="#fff0bc"
+stroke="#b47b20"/>
+
+<!-- BORLA DORADA -->
+
+<path d="M260 149 Q250 160 251 185 L269 185 Q270 160 260 149Z"
+fill="url(#capGold)"
+stroke="#e7c46f"/>
+
+<path d="M260 155 L254 184
+M260 155 L257 184
+M260 155 L260 184
+M260 155 L263 184
+M260 155 L266 184"
+stroke="#a97629"
+stroke-width=".8"
+fill="none"/>
+
+<circle cx="260" cy="150"
+r="5"
+fill="#ffe5a0"/>
+
+</g>
+
+<!-- PARTICULAS DORADAS -->
+
+<g fill="#f8d77c">
+
+<circle cx="49" cy="106" r="2"/>
+<circle cx="92" cy="35" r="1.8"/>
+<circle cx="213" cy="38" r="1.8"/>
+<circle cx="283" cy="159" r="2"/>
+<circle cx="43" cy="171" r="1.5"/>
+<circle cx="183" cy="181" r="2"/>
+<circle cx="306" cy="66" r="1.5"/>
+<circle cx="115" cy="185" r="1.5"/>
+
+</g>
+
+</svg>
+
+</template>
+
 <!-- PORTADA DE LA INVITACION -->
 
 <div class="cover" id="cover">
 
 <div class="frame">
 
-<div class="university gold">
+<div class="university">
+
 UNIVERSIDAD NACIONAL<br>
 TORIBIO RODRÍGUEZ DE MENDOZA<br>
 DE AMAZONAS
+
 </div>
 
-<div class="cap">🎓</div>
+<div class="cap" id="coverCap"></div>
 
 <div class="subtitle gold">
+
 TENEMOS EL HONOR DE INVITARLE A NUESTRA
+
 </div>
 
 <h1>Cena de<br>Promoción</h1>
 
-<div class="year">2026</div>
+<div class="year">2026 – II</div>
 
-<div class="line"></div>
+<div class="promotion-name">
+
+<div class="promotion-label">
+NUESTRA PROMOCIÓN
+</div>
+
+<h3>
+“Robert Merardo<br>
+de la Cruz Alvarado”
+</h3>
+
+</div>
 
 <div class="subtitle">
+
 INGENIERÍA EN AGRONEGOCIOS<br>
-<span class="gold">X CICLO · FIZBAC – UNTRM</span>
+
+<span class="gold">
+X CICLO · FIZBAC – UNTRM
+</span>
+
 </div>
 
 <p>Una noche para recordar</p>
 
-<button type="button" onclick="openInvitation()">
+<button type="button"
+onclick="openInvitation()">
+
 ✉ Abrir invitación
+
 </button>
 
 </div>
 
 </div>
 
-<!-- CONTENIDO DE LA INVITACION -->
+<!-- CONTENIDO PRINCIPAL -->
 
 <main id="invitation">
 
 <div class="frame" style="margin:auto">
 
-<div class="university gold">
+<div class="university">
+
 FIZBAC · UNTRM
+
 </div>
 
-<div class="cap">🎓</div>
+<div class="cap" id="mainCap"></div>
 
 <h1>Cena de<br>Promoción</h1>
 
-<div class="year">2026</div>
+<div class="year">2026 – II</div>
+
+<div class="promotion-name">
+
+<div class="promotion-label">
+PROMOCIÓN
+</div>
+
+<h3>
+“Robert Merardo<br>
+de la Cruz Alvarado”
+</h3>
+
+</div>
 
 <div class="subtitle">
+
 INGENIERÍA EN AGRONEGOCIOS<br>
 X CICLO
+
 </div>
 
 <div class="line"></div>
 
-<!-- MENSAJE PARA LOS DOCENTES -->
+<!-- SALUDO A LOS DOCENTES -->
 
 <section>
 
 <h2>Estimado(a) docente</h2>
 
 <p>
+
 Reciba un cordial saludo de parte de los estudiantes
 del X ciclo de la Escuela Profesional de Ingeniería
 en Agronegocios – FIZBAC, UNTRM.
+
 </p>
 
 <p>
+
 Nos complace invitarle a nuestra Cena de Promoción
-2026, una ocasión especial en la que celebraremos
+2026 – II, una ocasión especial en la que celebraremos
 la culminación de nuestra etapa universitaria,
 compartiendo este importante logro con quienes
 contribuyeron a nuestra formación profesional.
+
 </p>
+
+</section>
+
+<div class="line"></div>
+
+<!-- RECONOCIMIENTO ESPECIAL -->
+
+<section>
+
+<div class="tribute">
+
+<div class="ornament">
+✧ ─ ✦ ─ ✧
+</div>
+
+<div class="tribute-label">
+
+UN NOMBRE QUE NOS INSPIRA
+
+</div>
+
+<h2>Promoción 2026 – II</h2>
+
+<h3>
+
+“Robert Merardo<br>
+de la Cruz Alvarado”
+
+</h3>
+
+<div class="line"></div>
+
+<p>
+
+Con especial cariño, respeto y admiración,
+nuestra promoción tiene el orgullo de llevar
+su nombre, como expresión de nuestra gratitud
+y reconocimiento por sus enseñanzas y su
+valioso ejemplo.
+
+</p>
+
+<p>
+
+En esta ocasión tan especial, queremos hacerle
+llegar nuestro afecto, nuestros mejores deseos
+y la alegría de compartir con usted este
+importante logro.
+
+</p>
+
+<div class="line"></div>
+
+<p class="tribute-quote">
+
+“Hay personas que, con sus enseñanzas
+y su ejemplo, nos inspiran a crecer
+y alcanzar nuestros sueños”.
+
+</p>
+
+<div class="line"></div>
+
+<div class="tribute-signature">
+
+CON CARIÑO, ADMIRACIÓN Y GRATITUD<br>
+
+X CICLO · INGENIERÍA EN AGRONEGOCIOS
+
+</div>
+
+</div>
 
 </section>
 
@@ -515,11 +1051,15 @@ contribuyeron a nuestra formación profesional.
 <strong>Restaurante DeAtos</strong>
 
 <p style="margin:12px 0 5px;font-size:15px;">
+
 Prolongación Piura N.° 132
+
 </p>
 
 <p style="margin:0;font-size:13px;">
+
 Chachapoyas – Amazonas
+
 </p>
 
 <a class="button"
@@ -548,23 +1088,35 @@ rel="noopener noreferrer">
 <div class="countdown" id="countdown">
 
 <div class="time">
+
 <b id="days">00</b>
+
 <small>DÍAS</small>
+
 </div>
 
 <div class="time">
+
 <b id="hours">00</b>
+
 <small>HORAS</small>
+
 </div>
 
 <div class="time">
+
 <b id="minutes">00</b>
+
 <small>MINUTOS</small>
+
 </div>
 
 <div class="time">
+
 <b id="seconds">00</b>
+
 <small>SEGUNDOS</small>
+
 </div>
 
 </div>
@@ -573,7 +1125,7 @@ rel="noopener noreferrer">
 
 <div class="line"></div>
 
-<!-- FORMULARIO CONECTADO A GOOGLE SHEETS -->
+<!-- FORMULARIO DE CONFIRMACION -->
 
 <section>
 
@@ -585,7 +1137,11 @@ method="POST">
 
 <h2>Confirmación de asistencia</h2>
 
-<label for="nombres">NOMBRES</label>
+<label for="nombres">
+
+NOMBRES
+
+</label>
 
 <input
 type="text"
@@ -596,7 +1152,11 @@ maxlength="100"
 autocomplete="given-name"
 required>
 
-<label for="apellidos">APELLIDOS</label>
+<label for="apellidos">
+
+APELLIDOS
+
+</label>
 
 <input
 type="text"
@@ -610,7 +1170,9 @@ required>
 <fieldset style="border:0;padding:0;margin:0;min-width:0;">
 
 <legend style="color:#e4c58a;font-size:13px;margin-bottom:15px;">
+
 ¿ASISTIRÁ AL EVENTO?
+
 </legend>
 
 <label class="rsvp-option">
@@ -640,8 +1202,11 @@ No, no asistiré
 </fieldset>
 
 <p class="rsvp-note">
+
 Sus datos serán utilizados únicamente
-para organizar nuestra Cena de Promoción 2026.
+para organizar nuestra Cena de Promoción
+2026 – II.
+
 </p>
 
 <button
@@ -656,27 +1221,44 @@ CONFIRMAR ASISTENCIA
 </form>
 
 <p class="rsvp-message">
+
 Será un honor contar con su distinguida presencia
 y compartir juntos esta significativa celebración.
+
 </p>
 
 </section>
 
 <div class="line"></div>
 
-<!-- MENSAJE FINAL -->
+<!-- DESPEDIDA DE LA INVITACION -->
 
 <p class="quote">
+
 “Los grandes logros merecen ser celebrados
 junto a quienes hicieron posible el camino”.
+
 </p>
 
 <h2>¡Los esperamos!</h2>
 
 <footer>
 
-PROMOCIÓN 2026 – X CICLO<br>
+<div class="ornament">✧ ✦ ✧</div>
+
+PROMOCIÓN 2026 – II
+
+<div class="footer-name">
+
+“Robert Merardo<br>
+de la Cruz Alvarado”
+
+</div>
+
+X CICLO<br>
+
 INGENIERÍA EN AGRONEGOCIOS<br>
+
 FIZBAC – UNTRM
 
 </footer>
@@ -687,19 +1269,76 @@ FIZBAC – UNTRM
 
 <script>
 
+/* INSERTAR BIRRETES DORADOS */
+
+function renderCap(containerId) {
+
+  const template =
+    document.getElementById("goldCapTemplate");
+
+  const clone =
+    template.content.cloneNode(true);
+
+  const ids = [
+    "capGold",
+    "baseGold",
+    "goldHalo"
+  ];
+
+  ids.forEach(function(id) {
+
+    const element =
+      clone.querySelector("#" + id);
+
+    if (element) {
+      element.id = containerId + "-" + id;
+    }
+
+  });
+
+  clone.querySelectorAll("[fill]").forEach(function(el) {
+
+    const fill = el.getAttribute("fill");
+
+    ids.forEach(function(id) {
+
+      if (fill === "url(#" + id + ")") {
+
+        el.setAttribute(
+          "fill",
+          "url(#" + containerId + "-" + id + ")"
+        );
+
+      }
+
+    });
+
+  });
+
+  document.getElementById(containerId)
+    .appendChild(clone);
+
+}
+
+renderCap("coverCap");
+
+renderCap("mainCap");
+
 /* ABRIR INVITACION */
 
 function openInvitation() {
 
-  document.getElementById("cover").style.display = "none";
+  document.getElementById("cover")
+    .style.display = "none";
 
-  document.getElementById("invitation").style.display = "block";
+  document.getElementById("invitation")
+    .style.display = "block";
 
   window.scrollTo(0,0);
 
 }
 
-/* CUENTA REGRESIVA CON HORARIO PERUANO */
+/* CUENTA REGRESIVA */
 
 const eventDate = new Date(
   "2026-12-18T20:30:00-05:00"
@@ -743,21 +1382,28 @@ function updateCountdown() {
 
 }
 
-countdownTimer = setInterval(updateCountdown,1000);
+countdownTimer = setInterval(
+  updateCountdown,
+  1000
+);
 
 updateCountdown();
 
-/* VALIDACION Y ENVIO DEL FORMULARIO */
+/* VALIDACION Y ENVIO DE RESPUESTAS */
 
-const form = document.getElementById("rsvpForm");
+const form =
+  document.getElementById("rsvpForm");
 
-const submitButton = document.getElementById("submitButton");
+const submitButton =
+  document.getElementById("submitButton");
 
 form.addEventListener("submit",function(event) {
 
-  const nombres = document.getElementById("nombres");
+  const nombres =
+    document.getElementById("nombres");
 
-  const apellidos = document.getElementById("apellidos");
+  const apellidos =
+    document.getElementById("apellidos");
 
   nombres.value = nombres.value.trim();
 
@@ -767,7 +1413,9 @@ form.addEventListener("submit",function(event) {
 
     event.preventDefault();
 
-    alert("Por favor, complete sus nombres y apellidos.");
+    alert(
+      "Por favor, complete sus nombres y apellidos."
+    );
 
     return;
 
@@ -775,17 +1423,19 @@ form.addEventListener("submit",function(event) {
 
   submitButton.disabled = true;
 
-  submitButton.textContent = "Enviando respuesta...";
+  submitButton.textContent =
+    "Enviando respuesta...";
 
 });
 
-/* RESTAURAR BOTON AL REGRESAR A LA PAGINA */
+/* RESTAURAR BOTON AL REGRESAR */
 
 window.addEventListener("pageshow",function() {
 
   submitButton.disabled = false;
 
-  submitButton.textContent = "CONFIRMAR ASISTENCIA";
+  submitButton.textContent =
+    "CONFIRMAR ASISTENCIA";
 
 });
 
