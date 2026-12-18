@@ -4,217 +4,400 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#081322">
 <title>Cena de Promoción 2026 | Agronegocios UNTRM</title>
 
 <style>
+
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,500&family=Montserrat:wght@300;400;500;600&display=swap');
 
-*{box-sizing:border-box}
-
-body{
-margin:0;
-background:radial-gradient(ellipse at top,#263e60,#081322 75%);
-color:#fff;
-font-family:'Montserrat',Arial,sans-serif;
-text-align:center;
-min-height:100vh;
+* {
+  box-sizing: border-box;
 }
 
-.gold{color:#e4c58a}
-
-h1,h2{
-font-family:'Cormorant Garamond',Georgia,serif;
-font-weight:500;
+body {
+  margin: 0;
+  background: radial-gradient(ellipse at top,#263e60,#081322 75%);
+  color: #fff;
+  font-family: 'Montserrat',Arial,sans-serif;
+  text-align: center;
+  min-height: 100vh;
 }
 
-.cover{
-min-height:100vh;
-display:flex;
-align-items:center;
-justify-content:center;
-padding:24px;
+.gold {
+  color: #e4c58a;
 }
 
-.frame{
-border:1px solid #c5a46c;
-outline:1px solid #786440;
-outline-offset:6px;
-max-width:650px;
-width:100%;
-padding:45px 24px;
-background:rgba(9,20,37,.75);
-box-shadow:0 15px 70px #0005;
+h1,h2 {
+  font-family: 'Cormorant Garamond',Georgia,serif;
+  font-weight: 500;
 }
 
-.university{
-font-size:11px;
-letter-spacing:2px;
-line-height:1.8;
+.cover {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
 }
 
-.cap{
-font-size:65px;
-margin:25px 0;
+.frame {
+  border: 1px solid #c5a46c;
+  outline: 1px solid #786440;
+  outline-offset: 6px;
+  max-width: 650px;
+  width: 100%;
+  padding: 45px 24px;
+  background: rgba(9,20,37,.75);
+  box-shadow: 0 15px 70px #0005;
 }
 
-h1{
-font-size:clamp(48px,10vw,85px);
-font-style:italic;
-line-height:.95;
-margin:20px 0;
-color:#e4c58a;
+.university {
+  font-size: 11px;
+  letter-spacing: 2px;
+  line-height: 1.8;
 }
 
-.year{
-font-family:Georgia,serif;
-font-size:48px;
-letter-spacing:12px;
-margin:20px 0;
+.cap {
+  font-size: 65px;
+  margin: 25px 0;
 }
 
-.subtitle{
-font-size:13px;
-letter-spacing:2px;
-line-height:1.8;
+h1 {
+  font-size: clamp(48px,10vw,85px);
+  font-style: italic;
+  line-height: .95;
+  margin: 20px 0;
+  color: #e4c58a;
 }
 
-.line{
-height:1px;
-background:linear-gradient(90deg,transparent,#d9b979,transparent);
-margin:28px auto;
-width:85%;
+.year {
+  font-family: Georgia,serif;
+  font-size: 48px;
+  letter-spacing: 12px;
+  margin: 20px 0;
 }
 
-button,.button{
-display:inline-block;
-border:1px solid #e4c58a;
-border-radius:5px;
-background:linear-gradient(135deg,#b89758,#f1dca8);
-color:#101b2e;
-padding:15px 25px;
-font-family:inherit;
-font-weight:600;
-cursor:pointer;
-text-decoration:none;
-margin:12px 0;
-transition:.3s;
+.subtitle {
+  font-size: 13px;
+  letter-spacing: 2px;
+  line-height: 1.8;
 }
 
-button:hover,.button:hover{
-transform:translateY(-3px);
-box-shadow:0 5px 25px #d9b97944;
+.line {
+  height: 1px;
+  background: linear-gradient(90deg,transparent,#d9b979,transparent);
+  margin: 28px auto;
+  width: 85%;
 }
 
-#invitation{
-display:none;
-max-width:700px;
-margin:auto;
-padding:30px 22px;
-animation:appear 1.5s ease;
+button,.button {
+  display: inline-block;
+  border: 1px solid #e4c58a;
+  border-radius: 5px;
+  background: linear-gradient(135deg,#b89758,#f1dca8);
+  color: #101b2e;
+  padding: 15px 25px;
+  font-family: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  margin: 12px 0;
+  transition: .3s;
 }
 
-@keyframes appear{
-from{opacity:0;transform:translateY(30px)}
-to{opacity:1;transform:translateY(0)}
+button:hover,.button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 25px #d9b97944;
 }
 
-section{
-padding:30px 15px;
+button:disabled {
+  opacity: .65;
+  cursor: wait;
+  transform: none;
 }
 
-p{
-font-size:15px;
-line-height:1.9;
-font-weight:300;
+#invitation {
+  display: none;
+  max-width: 700px;
+  margin: auto;
+  padding: 30px 22px;
+  animation: appear 1.5s ease;
 }
 
-h2{
-font-size:38px;
-color:#e4c58a;
-margin:10px 0 25px;
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
-.details{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:10px;
+section {
+  padding: 30px 10px;
 }
 
-.detail{
-border:1px solid #b8975855;
-padding:22px 5px;
-background:#ffffff05;
-border-radius:8px;
+p {
+  font-size: 15px;
+  line-height: 1.9;
+  font-weight: 300;
 }
 
-.detail span{
-display:block;
-font-size:26px;
-margin-bottom:12px;
+h2 {
+  font-size: 38px;
+  color: #e4c58a;
+  margin: 10px 0 25px;
 }
 
-.detail strong{
-font-size:14px;
+.details {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 10px;
 }
 
-.detail small{
-display:block;
-font-size:11px;
-color:#e4c58a;
-margin-top:8px;
+.detail {
+  border: 1px solid #b8975855;
+  padding: 22px 5px;
+  background: #ffffff05;
+  border-radius: 8px;
 }
 
-.countdown{
-display:grid;
-grid-template-columns:repeat(4,1fr);
-gap:8px;
+.detail span {
+  display: block;
+  font-size: 26px;
+  margin-bottom: 12px;
 }
 
-.time{
-border:1px solid #b8975866;
-padding:18px 4px;
-border-radius:6px;
+.detail strong {
+  font-size: 14px;
 }
 
-.time b{
-display:block;
-font-size:30px;
-color:#e4c58a;
-font-family:Georgia,serif;
+.detail small {
+  display: block;
+  font-size: 11px;
+  color: #e4c58a;
+  margin-top: 8px;
 }
 
-.time small{
-font-size:10px;
-letter-spacing:1px;
+.location {
+  grid-column: 1/-1;
+  padding: 25px 15px;
 }
 
-.quote{
-font-family:'Cormorant Garamond',Georgia,serif;
-font-style:italic;
-font-size:27px;
-color:#e4c58a;
-line-height:1.5;
+.location strong {
+  font-size: 22px;
+  color: #e4c58a;
 }
 
-footer{
-font-size:11px;
-letter-spacing:2px;
-line-height:2;
-padding:30px 0;
-color:#d8bc87;
+.countdown {
+  display: grid;
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  gap: 8px;
 }
 
-@media(max-width:400px){
-.detail strong{font-size:12px}
-.time b{font-size:24px}
-.subtitle{font-size:11px}
+.time {
+  border: 1px solid #b8975866;
+  padding: 18px 4px;
+  border-radius: 6px;
 }
+
+.time b {
+  display: block;
+  font-size: 30px;
+  color: #e4c58a;
+  font-family: Georgia,serif;
+}
+
+.time small {
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.quote {
+  font-family: 'Cormorant Garamond',Georgia,serif;
+  font-style: italic;
+  font-size: 27px;
+  color: #e4c58a;
+  line-height: 1.5;
+}
+
+/* FORMULARIO DE CONFIRMACION */
+
+.rsvp-form {
+  border: 1px solid #b8975880;
+  border-radius: 18px;
+  padding: 24px 16px;
+  background: rgba(255,255,255,.025);
+  text-align: left;
+}
+
+.rsvp-form h2 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 30px;
+  line-height: 1.1;
+}
+
+.rsvp-form label {
+  display: block;
+  color: #e4c58a;
+  font-size: 13px;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.rsvp-form input[type="text"] {
+  width: 100%;
+  padding: 16px 12px;
+  margin-bottom: 24px;
+  border: 1px solid #b8975870;
+  border-radius: 9px;
+  background: rgba(255,255,255,.05);
+  color: white;
+  font-family: inherit;
+  font-size: 16px;
+  outline: none;
+}
+
+.rsvp-form input[type="text"]:focus {
+  border-color: #e4c58a;
+  box-shadow: 0 0 10px #e4c58a30;
+}
+
+.rsvp-form input::placeholder {
+  color: #a1a5b0;
+}
+
+.rsvp-option {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 18px 10px;
+  border: 1px solid #b8975870;
+  border-radius: 10px;
+  background: rgba(255,255,255,.04);
+  margin-bottom: 12px !important;
+  cursor: pointer;
+}
+
+.rsvp-option input {
+  accent-color: #e4c58a;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.rsvp-option:has(input:checked) {
+  border-color: #e4c58a;
+  background: #e4c58a18;
+}
+
+.rsvp-submit {
+  width: 100%;
+  border-radius: 50px;
+  padding: 18px 10px;
+  margin-top: 20px;
+  background: linear-gradient(
+    180deg,
+    #fff1b8,
+    #d6aa4e,
+    #f5df9d
+  );
+  color: #081322;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.rsvp-note {
+  text-align: center;
+  font-size: 11px;
+  color: #c4c9d4;
+  line-height: 1.6;
+}
+
+.rsvp-message {
+  text-align: center;
+  color: #e4c58a;
+  font-size: 14px;
+}
+
+footer {
+  font-size: 11px;
+  letter-spacing: 2px;
+  line-height: 2;
+  padding: 30px 0;
+  color: #d8bc87;
+}
+
+/* ADAPTACION PARA CELULARES */
+
+@media(max-width:480px) {
+
+  .frame {
+    padding: 35px 14px;
+  }
+
+  section {
+    padding: 24px 0;
+  }
+
+  .detail strong {
+    font-size: 12px;
+  }
+
+  .location strong {
+    font-size: 21px;
+  }
+
+  .time b {
+    font-size: 24px;
+  }
+
+  .time small {
+    font-size: 8px;
+    letter-spacing: 0;
+  }
+
+  .subtitle {
+    font-size: 11px;
+  }
+
+  .rsvp-form {
+    padding: 22px 14px;
+  }
+
+  .rsvp-form h2 {
+    font-size: 28px;
+  }
+
+  .rsvp-submit {
+    font-size: 11px;
+    letter-spacing: .5px;
+  }
+
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
 </style>
 </head>
 
 <body>
 
+<!-- PORTADA DE LA INVITACION -->
+
 <div class="cover" id="cover">
+
 <div class="frame">
 
 <div class="university gold">
@@ -242,18 +425,23 @@ INGENIERÍA EN AGRONEGOCIOS<br>
 
 <p>Una noche para recordar</p>
 
-<button onclick="openInvitation()">
+<button type="button" onclick="openInvitation()">
 ✉ Abrir invitación
 </button>
 
 </div>
+
 </div>
+
+<!-- CONTENIDO DE LA INVITACION -->
 
 <main id="invitation">
 
 <div class="frame" style="margin:auto">
 
-<div class="university gold">FIZBAC · UNTRM</div>
+<div class="university gold">
+FIZBAC · UNTRM
+</div>
 
 <div class="cap">🎓</div>
 
@@ -267,6 +455,8 @@ X CICLO
 </div>
 
 <div class="line"></div>
+
+<!-- MENSAJE PARA LOS DOCENTES -->
 
 <section>
 
@@ -290,34 +480,39 @@ contribuyeron a nuestra formación profesional.
 
 <div class="line"></div>
 
+<!-- DETALLES DEL EVENTO -->
 
 <section>
 
 <h2>Detalles del evento</h2>
 
-<div class="details"
-style="grid-template-columns:repeat(2,minmax(0,1fr));">
+<div class="details">
 
 <div class="detail">
+
 <span>📅</span>
+
 <strong>18 de diciembre</strong>
+
 <small>VIERNES 2026</small>
+
 </div>
 
 <div class="detail">
+
 <span>🕰️</span>
+
 <strong>8:30 p. m.</strong>
+
 <small>HORA</small>
+
 </div>
 
-<div class="detail"
-style="grid-column:1/-1;padding:25px 15px;">
+<div class="detail location">
 
 <span>📍</span>
 
-<strong style="font-size:22px;color:#e4c58a;">
-Restaurante DeAtos
-</strong>
+<strong>Restaurante DeAtos</strong>
 
 <p style="margin:12px 0 5px;font-size:15px;">
 Prolongación Piura N.° 132
@@ -331,7 +526,9 @@ Chachapoyas – Amazonas
 href="https://www.google.com/maps/search/?api=1&amp;query=Restaurante+DeAtos+Prolongacion+Piura+132+Chachapoyas"
 target="_blank"
 rel="noopener noreferrer">
+
 📍 Ver ubicación
+
 </a>
 
 </div>
@@ -341,6 +538,8 @@ rel="noopener noreferrer">
 </section>
 
 <div class="line"></div>
+
+<!-- CUENTA REGRESIVA -->
 
 <section>
 
@@ -374,16 +573,89 @@ rel="noopener noreferrer">
 
 <div class="line"></div>
 
+<!-- FORMULARIO CONECTADO A GOOGLE SHEETS -->
+
 <section>
+
+<form
+id="rsvpForm"
+class="rsvp-form"
+action="https://script.google.com/macros/s/AKfycbwNgyVR_R55Bmw_NrIrtIuJU2-JimZzjXhduujyrv4gDOvFv5psv5aSAzOsd6AWyw36kg/exec"
+method="POST">
 
 <h2>Confirmación de asistencia</h2>
 
-<p>
-Agradeceremos confirmar su asistencia
-con los organizadores de la promoción.
+<label for="nombres">NOMBRES</label>
+
+<input
+type="text"
+id="nombres"
+name="nombres"
+placeholder="Ingrese sus nombres"
+maxlength="100"
+autocomplete="given-name"
+required>
+
+<label for="apellidos">APELLIDOS</label>
+
+<input
+type="text"
+id="apellidos"
+name="apellidos"
+placeholder="Ingrese sus apellidos"
+maxlength="100"
+autocomplete="family-name"
+required>
+
+<fieldset style="border:0;padding:0;margin:0;min-width:0;">
+
+<legend style="color:#e4c58a;font-size:13px;margin-bottom:15px;">
+¿ASISTIRÁ AL EVENTO?
+</legend>
+
+<label class="rsvp-option">
+
+<input
+type="radio"
+name="asistencia"
+value="Sí, asistiré"
+required>
+
+Sí, asistiré
+
+</label>
+
+<label class="rsvp-option">
+
+<input
+type="radio"
+name="asistencia"
+value="No, no asistiré"
+required>
+
+No, no asistiré
+
+</label>
+
+</fieldset>
+
+<p class="rsvp-note">
+Sus datos serán utilizados únicamente
+para organizar nuestra Cena de Promoción 2026.
 </p>
 
-<p>
+<button
+type="submit"
+id="submitButton"
+class="rsvp-submit">
+
+CONFIRMAR ASISTENCIA
+
+</button>
+
+</form>
+
+<p class="rsvp-message">
 Será un honor contar con su distinguida presencia
 y compartir juntos esta significativa celebración.
 </p>
@@ -391,6 +663,8 @@ y compartir juntos esta significativa celebración.
 </section>
 
 <div class="line"></div>
+
+<!-- MENSAJE FINAL -->
 
 <p class="quote">
 “Los grandes logros merecen ser celebrados
@@ -400,9 +674,11 @@ junto a quienes hicieron posible el camino”.
 <h2>¡Los esperamos!</h2>
 
 <footer>
+
 PROMOCIÓN 2026 – X CICLO<br>
 INGENIERÍA EN AGRONEGOCIOS<br>
 FIZBAC – UNTRM
+
 </footer>
 
 </div>
@@ -411,42 +687,107 @@ FIZBAC – UNTRM
 
 <script>
 
-function openInvitation(){
-document.getElementById("cover").style.display="none";
-document.getElementById("invitation").style.display="block";
-window.scrollTo(0,0);
+/* ABRIR INVITACION */
+
+function openInvitation() {
+
+  document.getElementById("cover").style.display = "none";
+
+  document.getElementById("invitation").style.display = "block";
+
+  window.scrollTo(0,0);
+
 }
+
+/* CUENTA REGRESIVA CON HORARIO PERUANO */
 
 const eventDate = new Date(
-"2026-12-18T20:30:00-05:00"
+  "2026-12-18T20:30:00-05:00"
 ).getTime();
 
-function updateCountdown(){
+let countdownTimer;
 
-const distance = eventDate - Date.now();
+function updateCountdown() {
 
-if(distance <= 0){
-document.getElementById("countdown").innerHTML =
-"<p style='grid-column:1/-1'>¡Llegó el momento de celebrar!</p>";
-return;
+  const distance = eventDate - Date.now();
+
+  if (distance <= 0) {
+
+    document.getElementById("countdown").innerHTML =
+      "<p style='grid-column:1/-1;color:#e4c58a'>¡Llegó el momento de celebrar!</p>";
+
+    clearInterval(countdownTimer);
+
+    return;
+
+  }
+
+  const values = {
+
+    days: Math.floor(distance / 86400000),
+
+    hours: Math.floor(distance / 3600000) % 24,
+
+    minutes: Math.floor(distance / 60000) % 60,
+
+    seconds: Math.floor(distance / 1000) % 60
+
+  };
+
+  for (const key in values) {
+
+    document.getElementById(key).textContent =
+      String(values[key]).padStart(2,"0");
+
+  }
+
 }
 
-const values = {
-days: Math.floor(distance/86400000),
-hours: Math.floor(distance/3600000)%24,
-minutes: Math.floor(distance/60000)%60,
-seconds: Math.floor(distance/1000)%60
-};
-
-for(const key in values){
-document.getElementById(key).textContent =
-String(values[key]).padStart(2,"0");
-}
-
-}
+countdownTimer = setInterval(updateCountdown,1000);
 
 updateCountdown();
-setInterval(updateCountdown,1000);
+
+/* VALIDACION Y ENVIO DEL FORMULARIO */
+
+const form = document.getElementById("rsvpForm");
+
+const submitButton = document.getElementById("submitButton");
+
+form.addEventListener("submit",function(event) {
+
+  const nombres = document.getElementById("nombres");
+
+  const apellidos = document.getElementById("apellidos");
+
+  nombres.value = nombres.value.trim();
+
+  apellidos.value = apellidos.value.trim();
+
+  if (!nombres.value || !apellidos.value) {
+
+    event.preventDefault();
+
+    alert("Por favor, complete sus nombres y apellidos.");
+
+    return;
+
+  }
+
+  submitButton.disabled = true;
+
+  submitButton.textContent = "Enviando respuesta...";
+
+});
+
+/* RESTAURAR BOTON AL REGRESAR A LA PAGINA */
+
+window.addEventListener("pageshow",function() {
+
+  submitButton.disabled = false;
+
+  submitButton.textContent = "CONFIRMAR ASISTENCIA";
+
+});
 
 </script>
 
