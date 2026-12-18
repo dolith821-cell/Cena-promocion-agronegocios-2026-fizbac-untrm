@@ -1,0 +1,432 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cena de Promoción 2026 | Agronegocios UNTRM</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,500&family=Montserrat:wght@300;400;500;600&display=swap');
+
+*{box-sizing:border-box}
+
+body{
+margin:0;
+background:radial-gradient(ellipse at top,#263e60,#081322 75%);
+color:#fff;
+font-family:'Montserrat',Arial,sans-serif;
+text-align:center;
+min-height:100vh;
+}
+
+.gold{color:#e4c58a}
+
+h1,h2{
+font-family:'Cormorant Garamond',Georgia,serif;
+font-weight:500;
+}
+
+.cover{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:24px;
+}
+
+.frame{
+border:1px solid #c5a46c;
+outline:1px solid #786440;
+outline-offset:6px;
+max-width:650px;
+width:100%;
+padding:45px 24px;
+background:rgba(9,20,37,.75);
+box-shadow:0 15px 70px #0005;
+}
+
+.university{
+font-size:11px;
+letter-spacing:2px;
+line-height:1.8;
+}
+
+.cap{
+font-size:65px;
+margin:25px 0;
+}
+
+h1{
+font-size:clamp(48px,10vw,85px);
+font-style:italic;
+line-height:.95;
+margin:20px 0;
+color:#e4c58a;
+}
+
+.year{
+font-family:Georgia,serif;
+font-size:48px;
+letter-spacing:12px;
+margin:20px 0;
+}
+
+.subtitle{
+font-size:13px;
+letter-spacing:2px;
+line-height:1.8;
+}
+
+.line{
+height:1px;
+background:linear-gradient(90deg,transparent,#d9b979,transparent);
+margin:28px auto;
+width:85%;
+}
+
+button,.button{
+display:inline-block;
+border:1px solid #e4c58a;
+border-radius:5px;
+background:linear-gradient(135deg,#b89758,#f1dca8);
+color:#101b2e;
+padding:15px 25px;
+font-family:inherit;
+font-weight:600;
+cursor:pointer;
+text-decoration:none;
+margin:12px 0;
+transition:.3s;
+}
+
+button:hover,.button:hover{
+transform:translateY(-3px);
+box-shadow:0 5px 25px #d9b97944;
+}
+
+#invitation{
+display:none;
+max-width:700px;
+margin:auto;
+padding:30px 22px;
+animation:appear 1.5s ease;
+}
+
+@keyframes appear{
+from{opacity:0;transform:translateY(30px)}
+to{opacity:1;transform:translateY(0)}
+}
+
+section{
+padding:30px 15px;
+}
+
+p{
+font-size:15px;
+line-height:1.9;
+font-weight:300;
+}
+
+h2{
+font-size:38px;
+color:#e4c58a;
+margin:10px 0 25px;
+}
+
+.details{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:10px;
+}
+
+.detail{
+border:1px solid #b8975855;
+padding:22px 5px;
+background:#ffffff05;
+border-radius:8px;
+}
+
+.detail span{
+display:block;
+font-size:26px;
+margin-bottom:12px;
+}
+
+.detail strong{
+font-size:14px;
+}
+
+.detail small{
+display:block;
+font-size:11px;
+color:#e4c58a;
+margin-top:8px;
+}
+
+.countdown{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:8px;
+}
+
+.time{
+border:1px solid #b8975866;
+padding:18px 4px;
+border-radius:6px;
+}
+
+.time b{
+display:block;
+font-size:30px;
+color:#e4c58a;
+font-family:Georgia,serif;
+}
+
+.time small{
+font-size:10px;
+letter-spacing:1px;
+}
+
+.quote{
+font-family:'Cormorant Garamond',Georgia,serif;
+font-style:italic;
+font-size:27px;
+color:#e4c58a;
+line-height:1.5;
+}
+
+footer{
+font-size:11px;
+letter-spacing:2px;
+line-height:2;
+padding:30px 0;
+color:#d8bc87;
+}
+
+@media(max-width:400px){
+.detail strong{font-size:12px}
+.time b{font-size:24px}
+.subtitle{font-size:11px}
+}
+</style>
+</head>
+
+<body>
+
+<div class="cover" id="cover">
+<div class="frame">
+
+<div class="university gold">
+UNIVERSIDAD NACIONAL<br>
+TORIBIO RODRÍGUEZ DE MENDOZA<br>
+DE AMAZONAS
+</div>
+
+<div class="cap">🎓</div>
+
+<div class="subtitle gold">
+TENEMOS EL HONOR DE INVITARLE A NUESTRA
+</div>
+
+<h1>Cena de<br>Promoción</h1>
+
+<div class="year">2026</div>
+
+<div class="line"></div>
+
+<div class="subtitle">
+INGENIERÍA EN AGRONEGOCIOS<br>
+<span class="gold">X CICLO · FIZBAC – UNTRM</span>
+</div>
+
+<p>Una noche para recordar</p>
+
+<button onclick="openInvitation()">
+✉ Abrir invitación
+</button>
+
+</div>
+</div>
+
+<main id="invitation">
+
+<div class="frame" style="margin:auto">
+
+<div class="university gold">FIZBAC · UNTRM</div>
+
+<div class="cap">🎓</div>
+
+<h1>Cena de<br>Promoción</h1>
+
+<div class="year">2026</div>
+
+<div class="subtitle">
+INGENIERÍA EN AGRONEGOCIOS<br>
+X CICLO
+</div>
+
+<div class="line"></div>
+
+<section>
+
+<h2>Estimado(a) docente</h2>
+
+<p>
+Reciba un cordial saludo de parte de los estudiantes
+del X ciclo de la Escuela Profesional de Ingeniería
+en Agronegocios – FIZBAC, UNTRM.
+</p>
+
+<p>
+Nos complace invitarle a nuestra Cena de Promoción
+2026, una ocasión especial en la que celebraremos
+la culminación de nuestra etapa universitaria,
+compartiendo este importante logro con quienes
+contribuyeron a nuestra formación profesional.
+</p>
+
+</section>
+
+<div class="line"></div>
+
+<section>
+
+<h2>Detalles del evento</h2>
+
+<div class="details">
+
+<div class="detail">
+<span>📅</span>
+<strong>18 Diciembre</strong>
+<small>VIERNES 2026</small>
+</div>
+
+<div class="detail">
+<span>🕰️</span>
+<strong>8:30 p. m.</strong>
+<small>HORA</small>
+</div>
+
+<div class="detail">
+<span>📍</span>
+<strong>DeAtos</strong>
+<small>LUGAR</small>
+</div>
+
+</div>
+
+</section>
+
+<div class="line"></div>
+
+<section>
+
+<h2>Falta muy poco</h2>
+
+<div class="countdown" id="countdown">
+
+<div class="time">
+<b id="days">00</b>
+<small>DÍAS</small>
+</div>
+
+<div class="time">
+<b id="hours">00</b>
+<small>HORAS</small>
+</div>
+
+<div class="time">
+<b id="minutes">00</b>
+<small>MINUTOS</small>
+</div>
+
+<div class="time">
+<b id="seconds">00</b>
+<small>SEGUNDOS</small>
+</div>
+
+</div>
+
+</section>
+
+<div class="line"></div>
+
+<section>
+
+<h2>Confirmación de asistencia</h2>
+
+<p>
+Agradeceremos confirmar su asistencia
+con los organizadores de la promoción.
+</p>
+
+<p>
+Será un honor contar con su distinguida presencia
+y compartir juntos esta significativa celebración.
+</p>
+
+</section>
+
+<div class="line"></div>
+
+<p class="quote">
+“Los grandes logros merecen ser celebrados
+junto a quienes hicieron posible el camino”.
+</p>
+
+<h2>¡Los esperamos!</h2>
+
+<footer>
+PROMOCIÓN 2026 – X CICLO<br>
+INGENIERÍA EN AGRONEGOCIOS<br>
+FIZBAC – UNTRM
+</footer>
+
+</div>
+
+</main>
+
+<script>
+
+function openInvitation(){
+document.getElementById("cover").style.display="none";
+document.getElementById("invitation").style.display="block";
+window.scrollTo(0,0);
+}
+
+const eventDate = new Date(
+"2026-12-18T20:30:00-05:00"
+).getTime();
+
+function updateCountdown(){
+
+const distance = eventDate - Date.now();
+
+if(distance <= 0){
+document.getElementById("countdown").innerHTML =
+"<p style='grid-column:1/-1'>¡Llegó el momento de celebrar!</p>";
+return;
+}
+
+const values = {
+days: Math.floor(distance/86400000),
+hours: Math.floor(distance/3600000)%24,
+minutes: Math.floor(distance/60000)%60,
+seconds: Math.floor(distance/1000)%60
+};
+
+for(const key in values){
+document.getElementById(key).textContent =
+String(values[key]).padStart(2,"0");
+}
+
+}
+
+updateCountdown();
+setInterval(updateCountdown,1000);
+
+</script>
+
+</body>
+</html>
